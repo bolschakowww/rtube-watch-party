@@ -47,4 +47,4 @@ Rtube Watch Party 可供个人非商业使用。Rtube 使用条款、第三方�
 
 ## ✉️ 联系我们
 
-[r07728378@gmail.com](mailto:r07728378@gmail.com)
+[r07728378@gmail.com](mailto:r07728378@gmail.com) · [在 GitHub 上报告问题](https://github.com/bolschakowww/rtube-watch-party/issues/new?template=bug_report.md)

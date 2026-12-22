@@ -47,4 +47,4 @@ Rtube Watch Party распространяется для личного нек�
 
 ## ✉️ Связь
 
-[r07728378@gmail.com](mailto:r07728378@gmail.com)
+[r07728378@gmail.com](mailto:r07728378@gmail.com) · [Сообщить об ошибке на GitHub](https://github.com/bolschakowww/rtube-watch-party/issues/new?template=bug_report.md)

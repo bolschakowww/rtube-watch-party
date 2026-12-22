@@ -47,4 +47,4 @@ Rtube Watch Party está disponible para uso personal no comercial. Las condicion
 
 ## ✉️ Contacto
 
-[r07728378@gmail.com](mailto:r07728378@gmail.com)
+[r07728378@gmail.com](mailto:r07728378@gmail.com) · [Informar de un error en GitHub](https://github.com/bolschakowww/rtube-watch-party/issues/new?template=bug_report.md)
